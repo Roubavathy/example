@@ -1,0 +1,1556 @@
+{
+    "actions": [
+        {
+            "COMMAND": null,
+            "RESPONSE": null
+        },
+        {
+            "COMMAND": "[1783532930.586][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [ \"--remote-allow-origins=*\" ],\n            \"binary\": \"C:\\\\Users\\\\hp\\\\.cache\\\\selenium\\\\chrome\\\\win64\\\\150.0.7871.49\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\",\n            \"driver\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
+            "RESPONSE": "[1783532934.875][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"150.0.7871.49\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"150.0.7871.49 (7ab03afd1c9903523ed81ffbb459a307bcb8a0bf-refs/branch-heads/7871@{#2042})\",\n         \"userDataDir\": \"C:\\\\Users\\\\hp\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir21692_411663020\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:55079\"\n      },\n      \"goog:processID\": 7272,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"1290f2c17420aa22f34763d358794ec0\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532935.442][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND MaximizeWindow {\n}\n",
+            "RESPONSE": "[1783532935.556][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE MaximizeWindow {\n   \"height\": 744,\n   \"width\": 1382,\n   \"x\": -8,\n   \"y\": -8\n}\n"
+        },
+        {
+            "COMMAND": "[1783532935.613][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1783532938.966][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE Navigate\n"
+        },
+        {
+            "COMMAND": "[1783532939.012][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532939.451][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532940.042][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532941.751][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.504DB8061C9751D68FA0B4ED19942B5B.e.425\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532941.760][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"tag name\",\n   \"value\": \"body\"\n}\n",
+            "RESPONSE": "[1783532941.782][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.504DB8061C9751D68FA0B4ED19942B5B.e.426\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532941.803][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND TypeElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.504DB8061C9751D68FA0B4ED19942B5B.e.426\",\n   \"text\": \"\u00ee\u20ac\u0152\",\n   \"value\": [ \"\u00ee\u20ac\u0152\" ]\n}\n",
+            "RESPONSE": "[1783532942.004][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1783532942.015][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1783532942.033][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.504DB8061C9751D68FA0B4ED19942B5B.e.81\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532942.121][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND IsElementEnabled {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.504DB8061C9751D68FA0B4ED19942B5B.e.81\"\n}\n",
+            "RESPONSE": "[1783532942.137][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1783532942.145][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND ClearElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.504DB8061C9751D68FA0B4ED19942B5B.e.81\"\n}\n",
+            "RESPONSE": "[1783532942.274][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE ClearElement\n"
+        },
+        {
+            "COMMAND": "[1783532942.280][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND TypeElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.504DB8061C9751D68FA0B4ED19942B5B.e.81\",\n   \"text\": \"Washing Machine\",\n   \"value\": [ \"W\", \"a\", \"s\", \"h\", \"i\", \"n\", \"g\", \" \", \"M\", \"a\", \"c\", \"h\", \"i\", \"n\", \"e\" ]\n}\n",
+            "RESPONSE": "[1783532942.772][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1783532942.778][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1783532942.885][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.504DB8061C9751D68FA0B4ED19942B5B.e.81\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532942.932][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND IsElementEnabled {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.504DB8061C9751D68FA0B4ED19942B5B.e.81\"\n}\n",
+            "RESPONSE": "[1783532942.945][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1783532942.955][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND TypeElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.504DB8061C9751D68FA0B4ED19942B5B.e.81\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
+            "RESPONSE": "[1783532946.402][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1783532946.413][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetUrl {\n}\n",
+            "RESPONSE": "[1783532946.440][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetUrl \"https://www.flipkart.com/search?q=Washing%20Machine&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off\"\n"
+        },
+        {
+            "COMMAND": "[1783532946.447][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'s6YJlm')]//div[contains(text(),'Popularity')]\"\n}\n",
+            "RESPONSE": "[1783532946.464][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.1885\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532946.480][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND IsElementEnabled {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.1885\"\n}\n",
+            "RESPONSE": "[1783532946.487][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1783532946.491][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND ClickElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.1885\"\n}\n",
+            "RESPONSE": "[1783532946.671][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1783532948.686][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-7-12')]\"\n}\n",
+            "RESPONSE": "[1783532948.744][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.1936\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2606\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2607\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2608\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2609\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2610\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2611\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2612\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2613\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2614\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2615\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2616\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2617\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2618\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2619\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2620\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2621\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2622\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2623\"\n}, \"...\" ]\n"
+        },
+        {
+            "COMMAND": "[1783532948.752][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.1936\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532948.766][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532948.769][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532948.788][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532948.791][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2606\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532948.800][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532948.803][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532948.813][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532948.816][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2607\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532948.826][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532948.829][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532948.839][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532948.842][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2608\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532948.855][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532948.858][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532948.868][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532948.872][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2609\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532948.883][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532948.886][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532948.897][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532948.900][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2610\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532948.909][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532948.912][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532948.922][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532948.925][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2611\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532948.935][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532948.937][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532948.947][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532948.950][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2612\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532948.959][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532948.962][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532948.971][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532948.975][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2613\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532948.985][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532948.988][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532948.998][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.001][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2614\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.011][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.014][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.024][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.027][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2615\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.037][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.040][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.049][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.053][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2616\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.063][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.066][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.076][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.079][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2617\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.089][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.092][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.103][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.106][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2618\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.117][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.120][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.130][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.133][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2619\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.142][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.146][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.155][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.159][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2620\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.168][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.171][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.180][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.183][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2621\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.193][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.196][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.205][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.208][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2622\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.218][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.220][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.230][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.233][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2623\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.241][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.244][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.253][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.256][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2624\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.266][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.269][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.278][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.282][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2625\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.291][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.293][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.303][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.306][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2626\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.315][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.317][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.327][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.330][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2627\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.340][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.342][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.353][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.356][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2628\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'CjyrHS')]//div[contains(@class,'MKiFS6')]\"\n}\n",
+            "RESPONSE": "[1783532949.365][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532949.368][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.B8FF6DA37D4892C79FF466E374581AC4.e.2629\"\n}\n",
+            "RESPONSE": "[1783532949.377][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1783532949.381][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1783532951.710][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE Navigate\n"
+        },
+        {
+            "COMMAND": "[1783532951.719][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532951.813][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532952.324][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532952.379][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532952.899][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532952.916][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532953.424][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532953.439][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532953.949][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532953.967][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532954.475][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532954.493][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532955.002][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532955.015][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532955.529][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532955.552][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532956.069][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532956.082][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532956.599][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532956.609][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532957.128][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532957.140][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532957.656][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532957.686][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532958.197][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532958.221][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532958.738][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532958.749][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532959.261][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532959.271][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532959.790][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532959.802][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532960.317][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532960.341][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532960.860][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532960.877][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532961.397][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532961.409][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532961.925][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532961.939][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532961.946][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1783532961.955][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.563F285D7D3183127985C6112E8275FC.e.2706\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532961.975][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND IsElementEnabled {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.563F285D7D3183127985C6112E8275FC.e.2706\"\n}\n",
+            "RESPONSE": "[1783532961.999][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1783532962.005][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND ClearElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.563F285D7D3183127985C6112E8275FC.e.2706\"\n}\n",
+            "RESPONSE": "[1783532962.103][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE ClearElement\n"
+        },
+        {
+            "COMMAND": "[1783532962.112][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND TypeElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.563F285D7D3183127985C6112E8275FC.e.2706\",\n   \"text\": \"iPhone\",\n   \"value\": [ \"i\", \"P\", \"h\", \"o\", \"n\", \"e\" ]\n}\n",
+            "RESPONSE": "[1783532962.332][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1783532962.337][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1783532962.443][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.563F285D7D3183127985C6112E8275FC.e.2706\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532962.493][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND IsElementEnabled {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.563F285D7D3183127985C6112E8275FC.e.2706\"\n}\n",
+            "RESPONSE": "[1783532962.507][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1783532962.512][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND TypeElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.563F285D7D3183127985C6112E8275FC.e.2706\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
+            "RESPONSE": "[1783532964.083][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1783532964.086][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetUrl {\n}\n",
+            "RESPONSE": "[1783532964.232][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetUrl \"https://www.flipkart.com/search?q=iPhone&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.271][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-7-12')]\"\n}\n",
+            "RESPONSE": "[1783532966.298][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4670\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4671\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4672\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4673\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4674\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4675\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4676\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4677\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4678\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4679\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4680\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4681\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4682\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4683\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4684\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4685\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4686\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4687\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4688\"\n}, \"...\" ]\n"
+        },
+        {
+            "COMMAND": "[1783532966.308][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4670\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532966.329][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4694\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.331][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4694\"\n}\n",
+            "RESPONSE": "[1783532966.343][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 17 (Black, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.346][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4670\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532966.362][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.364][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532966.376][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.382][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4671\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532966.392][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4669\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.394][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4669\"\n}\n",
+            "RESPONSE": "[1783532966.406][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 15 (Black, 128 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.409][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4671\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532966.419][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.422][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532966.431][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.434][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4672\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532966.446][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4696\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.449][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4696\"\n}\n",
+            "RESPONSE": "[1783532966.459][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 16 (Black, 128 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.462][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4672\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532966.474][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.478][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532966.492][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.496][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4673\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532966.508][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4697\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.510][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4697\"\n}\n",
+            "RESPONSE": "[1783532966.519][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 16 (Teal, 128 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.524][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4673\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532966.534][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.536][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532966.553][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.559][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4674\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532966.575][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4698\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.578][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4698\"\n}\n",
+            "RESPONSE": "[1783532966.594][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 17 (White, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.598][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4674\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532966.612][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.615][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532966.627][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.631][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4675\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532966.649][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4699\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.651][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4699\"\n}\n",
+            "RESPONSE": "[1783532966.664][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 17 Pro (Silver, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.671][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4675\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532966.685][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.691][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532966.702][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.706][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4676\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532966.716][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4700\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.719][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4700\"\n}\n",
+            "RESPONSE": "[1783532966.731][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 17 (Black, 512 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.735][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4676\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532966.747][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.750][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532966.761][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.767][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4677\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532966.782][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4701\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.785][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4701\"\n}\n",
+            "RESPONSE": "[1783532966.800][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 16 (White, 128 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.805][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4677\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532966.820][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.824][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532966.835][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.839][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4678\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532966.853][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4702\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.857][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4702\"\n}\n",
+            "RESPONSE": "[1783532966.874][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 16 (Ultramarine, 128 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.878][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4678\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532966.895][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.898][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532966.914][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.917][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4679\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532966.929][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4703\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.932][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4703\"\n}\n",
+            "RESPONSE": "[1783532966.950][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 15 (Blue, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.954][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4679\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532966.970][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532966.974][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532966.985][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532966.988][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4680\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532967.001][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4704\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.004][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4704\"\n}\n",
+            "RESPONSE": "[1783532967.016][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 17e (Black, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.020][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4680\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532967.033][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.036][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532967.051][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.057][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4681\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532967.067][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4705\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.070][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4705\"\n}\n",
+            "RESPONSE": "[1783532967.083][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 17 Pro (Deep Blue, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.086][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4681\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532967.101][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.104][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532967.117][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.120][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4682\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532967.133][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4706\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.136][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4706\"\n}\n",
+            "RESPONSE": "[1783532967.162][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 16 (Pink, 128 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.166][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4682\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532967.184][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.187][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532967.205][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.210][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4683\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532967.223][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4707\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.226][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4707\"\n}\n",
+            "RESPONSE": "[1783532967.242][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone Air (Sky Blue, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.245][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4683\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532967.263][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.267][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532967.283][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.288][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4684\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532967.305][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4708\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.310][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4708\"\n}\n",
+            "RESPONSE": "[1783532967.325][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 17 (Sage, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.329][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4684\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532967.347][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.351][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532967.364][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.369][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4685\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532967.383][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4709\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.385][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4709\"\n}\n",
+            "RESPONSE": "[1783532967.400][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 17 (Lavender, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.402][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4685\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532967.416][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.418][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532967.429][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.432][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4686\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532967.445][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4710\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.450][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4710\"\n}\n",
+            "RESPONSE": "[1783532967.464][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 17e (Soft Pink, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.467][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4686\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532967.484][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.487][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532967.505][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.510][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4687\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532967.522][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4711\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.525][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4711\"\n}\n",
+            "RESPONSE": "[1783532967.537][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 16 (Teal, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.541][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4687\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532967.562][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.565][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532967.581][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.585][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4688\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532967.598][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4712\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.601][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4712\"\n}\n",
+            "RESPONSE": "[1783532967.613][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 17 (Mist Blue, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.617][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4688\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532967.633][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.636][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532967.656][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.661][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4689\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532967.677][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4713\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.680][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4713\"\n}\n",
+            "RESPONSE": "[1783532967.694][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 16 (Black, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.698][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4689\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532967.711][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.714][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532967.727][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.731][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4690\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532967.745][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4714\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.752][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4714\"\n}\n",
+            "RESPONSE": "[1783532967.767][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 16 (White, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.774][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4690\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532967.800][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.804][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532967.831][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.836][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4691\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532967.865][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4715\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.869][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4715\"\n}\n",
+            "RESPONSE": "[1783532967.882][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 15 (Black, 256 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.885][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4691\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532967.901][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.904][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532967.917][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.921][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4692\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532967.935][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4716\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.938][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4716\"\n}\n",
+            "RESPONSE": "[1783532967.954][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 17 (Lavender, 512 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.961][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4692\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532967.973][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532967.976][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532967.990][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532967.996][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4693\",\n   \"using\": \"xpath\",\n   \"value\": \".//div[contains(@class,'RG5Slk')]\"\n}\n",
+            "RESPONSE": "[1783532968.012][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4717\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532968.014][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4717\"\n}\n",
+            "RESPONSE": "[1783532968.029][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Apple iPhone 16 Plus (White, 128 GB)\"\n"
+        },
+        {
+            "COMMAND": "[1783532968.032][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4693\",\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'col col-5-12 mao5dl')]//div[contains(@class,'HQe8jr')]\"\n}\n",
+            "RESPONSE": "[1783532968.052][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532968.055][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.08E077BEED27489FACC9B1E01D69891C.e.4695\"\n}\n",
+            "RESPONSE": "[1783532968.067][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"2% off\"\n"
+        },
+        {
+            "COMMAND": "[1783532968.072][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1783532972.138][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE Navigate\n"
+        },
+        {
+            "COMMAND": "[1783532972.141][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532972.313][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532972.833][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532972.939][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532973.454][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532973.469][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532973.983][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532973.993][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532974.512][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532974.529][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532975.045][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532975.078][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532975.584][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532975.597][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532976.114][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532976.124][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532976.660][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532976.680][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532977.196][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532977.205][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532977.719][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532977.734][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532978.247][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532978.285][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532978.805][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532978.825][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532979.333][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532979.344][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532979.861][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532979.871][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532980.390][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532980.406][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532980.922][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532980.933][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532981.451][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532981.488][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532982.003][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532982.024][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532982.533][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"\n}\n",
+            "RESPONSE": "[1783532982.548][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(@class,'q7ywiQ')]//span[contains(@class,'b3wTlE')]\"}\n  (Session info: chrome=150.0.7871.49)\n"
+        },
+        {
+            "COMMAND": "[1783532982.552][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1783532982.561][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.6DD7795CCAF32D01FC6375ACB7411D07.e.4796\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532982.581][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND IsElementEnabled {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.6DD7795CCAF32D01FC6375ACB7411D07.e.4796\"\n}\n",
+            "RESPONSE": "[1783532982.587][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1783532982.589][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND ClearElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.6DD7795CCAF32D01FC6375ACB7411D07.e.4796\"\n}\n",
+            "RESPONSE": "[1783532982.622][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE ClearElement\n"
+        },
+        {
+            "COMMAND": "[1783532982.625][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND TypeElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.6DD7795CCAF32D01FC6375ACB7411D07.e.4796\",\n   \"text\": \"Coffee Mug\",\n   \"value\": [ \"C\", \"o\", \"f\", \"f\", \"e\", \"e\", \" \", \"M\", \"u\", \"g\" ]\n}\n",
+            "RESPONSE": "[1783532982.802][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1783532982.806][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1783532982.887][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.6DD7795CCAF32D01FC6375ACB7411D07.e.4796\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532982.927][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND IsElementEnabled {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.6DD7795CCAF32D01FC6375ACB7411D07.e.4796\"\n}\n",
+            "RESPONSE": "[1783532982.940][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1783532982.943][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND TypeElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.6DD7795CCAF32D01FC6375ACB7411D07.e.4796\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
+            "RESPONSE": "[1783532984.974][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1783532984.978][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetUrl {\n}\n",
+            "RESPONSE": "[1783532985.011][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetUrl \"https://www.flipkart.com/search?q=Coffee%20Mug&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off\"\n"
+        },
+        {
+            "COMMAND": "[1783532987.019][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'lWX0_T')]\"\n}\n",
+            "RESPONSE": "[1783532987.079][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6381\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6382\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6383\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6384\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6385\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6386\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6387\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6388\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6389\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6390\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6391\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6392\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6393\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6394\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6395\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6396\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6397\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6398\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6399\"\n}, \"...\" ]\n"
+        },
+        {
+            "COMMAND": "[1783532987.085][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@title,'4') and contains(@title,'above')]\"\n}\n",
+            "RESPONSE": "[1783532987.102][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6426\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532987.116][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND IsElementEnabled {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6426\"\n}\n",
+            "RESPONSE": "[1783532987.126][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1783532987.129][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND ClickElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6426\"\n}\n",
+            "RESPONSE": "[1783532987.335][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1783532989.356][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'RGLWAk')]\"\n}\n",
+            "RESPONSE": "[1783532989.384][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6708\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6709\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6710\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6711\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6712\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6713\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6714\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6715\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6716\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6717\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6718\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6719\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6720\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6721\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6722\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6723\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6724\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6725\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6726\"\n}, \"...\" ]\n"
+        },
+        {
+            "COMMAND": "[1783532990.086][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6708\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532990.105][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.107][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532990.119][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.121][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6708\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532990.140][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6748\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.142][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6748\"\n}\n",
+            "RESPONSE": "[1783532990.155][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(244)\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.159][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6709\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532990.172][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.174][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532990.186][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.189][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6709\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532990.201][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6749\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.203][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6749\"\n}\n",
+            "RESPONSE": "[1783532990.215][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(83)\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.218][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6710\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532990.228][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.230][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532990.252][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.255][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6710\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532990.271][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6750\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.274][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6750\"\n}\n",
+            "RESPONSE": "[1783532990.289][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(1,365)\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.292][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6711\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532990.308][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.311][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532990.324][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.327][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6711\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532990.343][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6751\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.346][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6751\"\n}\n",
+            "RESPONSE": "[1783532990.366][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(199)\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.369][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6712\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532990.385][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.387][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532990.401][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.404][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6712\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532990.417][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6752\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.419][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6752\"\n}\n",
+            "RESPONSE": "[1783532990.432][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(1,217)\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.435][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6713\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532990.454][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.456][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532990.471][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.475][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6713\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532990.492][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6753\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.496][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6753\"\n}\n",
+            "RESPONSE": "[1783532990.509][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.513][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6714\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532990.525][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.528][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532990.542][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.548][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6714\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532990.567][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6754\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.570][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6754\"\n}\n",
+            "RESPONSE": "[1783532990.585][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(2,698)\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.588][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6715\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532990.601][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.603][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532990.616][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.619][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6715\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532990.632][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6755\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.635][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6755\"\n}\n",
+            "RESPONSE": "[1783532990.652][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(4)\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.655][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6716\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532990.671][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.674][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532990.691][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.694][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6716\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532990.709][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6756\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.711][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6756\"\n}\n",
+            "RESPONSE": "[1783532990.725][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(962)\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.728][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6717\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532990.743][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.745][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532990.763][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.766][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6717\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532990.780][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6757\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.783][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6757\"\n}\n",
+            "RESPONSE": "[1783532990.798][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(58)\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.801][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6718\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532990.814][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.817][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532990.829][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.833][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6718\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532990.848][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6758\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.852][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6758\"\n}\n",
+            "RESPONSE": "[1783532990.864][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(14)\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.868][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6719\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532990.881][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.883][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532990.894][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.897][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6719\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532990.907][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6759\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.910][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6759\"\n}\n",
+            "RESPONSE": "[1783532990.919][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(20)\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.923][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6720\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532990.932][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.935][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532990.945][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.947][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6720\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532990.961][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6760\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.964][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6760\"\n}\n",
+            "RESPONSE": "[1783532990.975][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(366)\"\n"
+        },
+        {
+            "COMMAND": "[1783532990.978][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6721\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532990.990][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532990.992][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.004][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.006][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6721\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.017][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6761\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.019][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6761\"\n}\n",
+            "RESPONSE": "[1783532991.029][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(4)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.032][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6722\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.043][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.045][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.059][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.066][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6722\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.081][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6762\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.084][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6762\"\n}\n",
+            "RESPONSE": "[1783532991.099][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(691)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.103][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6723\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.117][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.119][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.132][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.135][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6723\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.150][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6763\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.152][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6763\"\n}\n",
+            "RESPONSE": "[1783532991.164][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(6,177)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.167][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6724\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.178][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.182][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.192][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.195][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6724\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.205][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6764\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.207][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6764\"\n}\n",
+            "RESPONSE": "[1783532991.216][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(518)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.219][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6725\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.230][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.232][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.245][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.248][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6725\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.269][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6765\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.272][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6765\"\n}\n",
+            "RESPONSE": "[1783532991.287][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.291][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6726\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.306][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.309][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.322][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.326][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6726\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.338][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6766\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.344][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6766\"\n}\n",
+            "RESPONSE": "[1783532991.357][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(2)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.360][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6727\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.372][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.374][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.385][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.387][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6727\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.398][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6767\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.400][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6767\"\n}\n",
+            "RESPONSE": "[1783532991.410][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(590)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.413][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6728\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.423][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.425][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.434][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.437][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6728\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.448][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6768\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.452][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6768\"\n}\n",
+            "RESPONSE": "[1783532991.462][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(104)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.465][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6729\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.476][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.478][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.489][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.492][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6729\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.502][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6769\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.504][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6769\"\n}\n",
+            "RESPONSE": "[1783532991.513][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(1,884)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.516][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6730\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.525][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.527][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.537][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.542][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6730\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.552][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6770\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.554][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6770\"\n}\n",
+            "RESPONSE": "[1783532991.565][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(801)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.568][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6731\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.577][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.579][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.588][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.590][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6731\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.599][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6771\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.601][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6771\"\n}\n",
+            "RESPONSE": "[1783532991.610][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(2,209)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.612][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6732\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.621][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.623][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.636][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.640][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6732\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.654][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6772\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.657][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6772\"\n}\n",
+            "RESPONSE": "[1783532991.671][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(1,226)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.674][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6733\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.688][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.690][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.703][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.706][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6733\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.717][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6773\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.719][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6773\"\n}\n",
+            "RESPONSE": "[1783532991.730][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(17)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.734][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6734\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.745][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.748][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.759][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.761][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6734\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.773][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6774\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.777][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6774\"\n}\n",
+            "RESPONSE": "[1783532991.788][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(31)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.792][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6735\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.804][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.806][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.817][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.820][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6735\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.831][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6775\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.833][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6775\"\n}\n",
+            "RESPONSE": "[1783532991.848][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(14)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.851][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6736\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.863][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.865][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.880][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.884][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6736\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.901][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6776\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.903][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6776\"\n}\n",
+            "RESPONSE": "[1783532991.913][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(4)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.916][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6737\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.926][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.928][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532991.938][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.940][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6737\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532991.954][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6777\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.956][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6777\"\n}\n",
+            "RESPONSE": "[1783532991.969][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(1,098)\"\n"
+        },
+        {
+            "COMMAND": "[1783532991.972][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6738\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532991.986][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532991.989][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532992.002][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.004][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6738\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532992.016][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6778\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.018][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6778\"\n}\n",
+            "RESPONSE": "[1783532992.029][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(28)\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.032][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6739\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532992.046][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.049][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532992.060][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.063][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6739\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532992.076][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6779\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.079][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6779\"\n}\n",
+            "RESPONSE": "[1783532992.091][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(78)\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.094][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6740\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532992.105][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.107][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532992.130][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.132][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6740\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532992.142][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6780\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.146][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6780\"\n}\n",
+            "RESPONSE": "[1783532992.157][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(1,821)\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.159][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6741\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532992.169][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.172][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532992.182][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.185][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6741\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532992.194][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6781\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.196][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6781\"\n}\n",
+            "RESPONSE": "[1783532992.205][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(1,835)\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.207][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6742\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532992.216][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.218][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532992.227][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.229][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6742\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532992.240][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6782\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.242][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6782\"\n}\n",
+            "RESPONSE": "[1783532992.252][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(4)\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.255][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6743\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532992.267][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.269][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532992.280][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.288][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6743\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532992.299][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6783\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.302][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6783\"\n}\n",
+            "RESPONSE": "[1783532992.312][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(783)\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.315][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6744\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532992.326][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.328][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532992.341][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.345][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6744\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532992.355][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6784\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.357][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6784\"\n}\n",
+            "RESPONSE": "[1783532992.372][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(13)\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.376][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6745\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532992.390][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.393][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532992.407][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.410][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6745\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532992.422][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6785\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.425][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6785\"\n}\n",
+            "RESPONSE": "[1783532992.437][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(90)\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.441][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6746\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532992.457][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.459][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532992.472][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.474][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6746\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532992.486][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6786\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.488][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6786\"\n}\n",
+            "RESPONSE": "[1783532992.498][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(120)\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.501][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6747\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1783532992.512][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.514][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.5541\"\n}\n",
+            "RESPONSE": "[1783532992.524][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"Valenza Gifts Birthday Photo Print Cup with Metal Keych...\"\n"
+        },
+        {
+            "COMMAND": "[1783532992.527][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND FindChildElement {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6747\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@class,'PvbNMB')]\"\n}\n",
+            "RESPONSE": "[1783532992.539][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6787\"\n}\n"
+        },
+        {
+            "COMMAND": "[1783532992.543][INFO]: [1290f2c17420aa22f34763d358794ec0] COMMAND GetElementText {\n   \"id\": \"f.33AA113F2CEDAB52EB1BE87EAF2C053A.d.A0F90BA1639A94EF0E6CC095A8B09778.e.6787\"\n}\n",
+            "RESPONSE": "[1783532992.555][INFO]: [1290f2c17420aa22f34763d358794ec0] RESPONSE GetElementText \"(118)\"\n"
+        }
+    ]
+}

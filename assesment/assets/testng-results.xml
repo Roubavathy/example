@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-08T17:48:48Z" name="Test Suite for Buildout" finished-at="2026-07-08T17:49:53Z" duration-ms="64822">
+    <groups>
+    </groups>
+    <test started-at="2026-07-08T17:48:48Z" name="Test Cases for Buildout" finished-at="2026-07-08T17:49:53Z" duration-ms="64822">
+      <class name="demo.TestCases">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:demo.TestCases@5c10f1c3]" started-at="2026-07-08T23:18:48Z" name="startBrowser" finished-at="2026-07-08T23:18:55Z" duration-ms="6660" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testCase01()[pri:1, instance:demo.TestCases@5c10f1c3]" started-at="2026-07-08T23:18:55Z" name="testCase01" description="TestCase01-Look for high rated Washing Machines" finished-at="2026-07-08T23:19:09Z" duration-ms="13782" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase01 -->
+        <test-method signature="testCase02()[pri:2, instance:demo.TestCases@5c10f1c3]" started-at="2026-07-08T23:19:09Z" name="testCase02" description="TestCase02-Search iPhone, print the Titles and discount % of items" finished-at="2026-07-08T23:19:28Z" duration-ms="18689" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase02 -->
+        <test-method signature="testCase03()[pri:3, instance:demo.TestCases@5c10f1c3]" started-at="2026-07-08T23:19:28Z" name="testCase03" description="TestCase03-Search coffee mug" finished-at="2026-07-08T23:19:52Z" duration-ms="24492" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase03 -->
+        <test-method is-config="true" signature="endTest()[pri:0, instance:demo.TestCases@5c10f1c3]" started-at="2026-07-08T23:19:52Z" name="endTest" finished-at="2026-07-08T23:19:53Z" duration-ms="1161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTest -->
+      </class> <!-- demo.TestCases -->
+    </test> <!-- Test Cases for Buildout -->
+  </suite> <!-- Test Suite for Buildout -->
+</testng-results>
